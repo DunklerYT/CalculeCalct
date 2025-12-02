@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CableCalct" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:colorBackground">@color/black_pure</item>
+        <item name="colorSurface">@color/black_pure</item>
+        <item name="colorSurfaceContainer">@color/black_pure</item>
+        <item name="colorPrimary">@color/my_dark_primary</item>
+    </style>
+
+    <style name="Theme.CableCalct" parent="Base.Theme.CableCalct" />
+</resources>
